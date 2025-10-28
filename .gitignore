@@ -1,2 +1,6 @@
-BUILD_INSTRUCTIONS.md
-REFERENCE_FILES.md
+# GitKeeper logs and state
+.gitkeeper.log
+.gitkeeper.state
+
+# Discord webhook (sensitive)
+.discord-webhook
